@@ -1,5 +1,3 @@
-# Explosion Protection
-
 Chunk Lock can protect claimed land from explosion damage.
 
 ## Purpose
