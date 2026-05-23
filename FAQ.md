@@ -1,5 +1,3 @@
-# FAQ
-
 Use the dropdowns below to find quick answers about Chunk Lock.
 
 <details>
