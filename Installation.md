@@ -3,7 +3,7 @@
 | Component | Required |
 |---|---|
 | Minecraft | 1.20.1 |
-| Loader | Forge |
+| Loader | Forge 47.x.x |
 | Java | Use the Java version required by your Minecraft/Forge installation |
 
 ## Client Installation
