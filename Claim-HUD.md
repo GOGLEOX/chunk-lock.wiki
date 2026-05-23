@@ -1,5 +1,3 @@
-# Claim HUD
-
 The Claim HUD is a small text notification shown above the hotbar when a player enters a different claim state.
 
 ## Purpose
