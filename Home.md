@@ -1,54 +1,73 @@
 # Chunk Lock
 
-Chunk Lock is a lightweight chunk claiming and protection mod for Minecraft Forge focused on simple land ownership without economy systems, factions, chunk loading, or large administration overhead.
+Chunk Lock is a lightweight chunk claiming and protection mod for Minecraft focused on simple land ownership without factions, economies, chunk loading, or large administration systems.
 
-The goal is straightforward:
-provide practical protection mechanics that remain lightweight, predictable, and server-friendly.
+The purpose is simple: let players claim chunks, protect their land, understand where they are standing, and give server owners enough configuration to control behavior without turning the mod into a full server suite.
 
-## Features
+## Core Features
 
 - Chunk-based land claiming
-- Wilderness detection
+- Wilderness detection for unclaimed land
 - Configurable claim tool
 - Claim HUD above the hotbar
 - Connected claim boundary visualization
-- Optional trust system
-- Optional limited-use claim tools
+- Trust system for allowing other players to interact in claims
+- Optional claim tool use limits
 - Optional paper-based claim tool repair
+- Claim tool tooltip use display
 - Configurable explosion protection
+- Admin inspection support
 - Dedicated server support
-- Lightweight implementation
-- Modpack-friendly philosophy
+- Modpack-friendly design
+
+## What Chunk Lock Is
+
+Chunk Lock is intended for:
+
+- small survival servers
+- SMP servers
+- vanilla-plus modpacks
+- lightweight public servers
+- players who want simple land protection without a faction system
+
+## What Chunk Lock Is Not
+
+Chunk Lock is not intended to be:
+
+- a faction mod
+- an economy mod
+- a town or nation system
+- a teleport/home system
+- a chunk loading mod
+- a large server administration suite
+
+Those omissions are intentional design choices.
 
 ## Supported Platforms
 
-| Loader | Minecraft Version |
-|---|---|
-| Forge | 1.20.1 |
+| Loader | Minecraft Version | Status |
+|---|---:|---|
+| Forge | 1.20.1 | Supported |
 
-Additional compatibility may be added in future releases.
+Additional loader or Minecraft version support may be added depending on demand and maintainability.
 
-## Quick Links
+## Quick Start
+
+1. Install Chunk Lock.
+2. Join a world or server.
+3. Use the configured claim tool, default `minecraft:map`, to claim land.
+4. Use `/chunklock show` to view the claim boundary.
+5. Trust other players only when you want them to interact with your claim.
+
+## Important Pages
 
 - [[Installation]]
 - [[Getting Started]]
 - [[Commands]]
 - [[Configuration]]
+- [[Claim Tool System]]
 - [[FAQ]]
 - [[Support]]
-
-## Philosophy
-
-Chunk Lock is intentionally restrained in scope.
-
-The mod is designed to:
-- stay lightweight
-- minimize server overhead
-- avoid unnecessary GUI systems
-- avoid factions/economies/ranks
-- remain easy to configure and maintain
-
-Chunk Lock is not intended to become a full server administration suite.
 
 ---
 
