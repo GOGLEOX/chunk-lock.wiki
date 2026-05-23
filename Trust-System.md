@@ -1,5 +1,3 @@
-# Trust System
-
 The trust system allows claim owners to let other players interact inside their claims without transferring ownership.
 
 ## Purpose
