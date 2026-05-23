@@ -65,9 +65,12 @@ Version support depends on:
 
 ## Map and Minimap Integrations
 
-Possible integration targets:
+Current integrations:
 
 - JourneyMap
+
+Possible integration targets:
+
 - Xaero's Minimap
 - Xaero's World Map
 
